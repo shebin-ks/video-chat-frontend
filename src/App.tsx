@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import io from 'socket.io-client';
 
-const socket = io('http://192.168.0.79:5000'); // This is fine
+const socket = io('https://video-chat-backend-7od8.onrender.com'); // This is fine
 
 export default function App() {
   const localVideoRef = useRef<HTMLVideoElement>(null);
